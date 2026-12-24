@@ -24,7 +24,7 @@ Importa tus libros en formato **PDF** o **EPUB**, conserva portadas e índices d
 
 Android 8+ &nbsp;·&nbsp; PDF y EPUB &nbsp;·&nbsp; 100% Local y Offline &nbsp;·&nbsp; Sin cuentas ni anuncios
 
-<a href="#caracteristicas">Características</a> &nbsp;·&nbsp; <a href="#instalacion">Instalación APK</a> &nbsp;·&nbsp; <a href="#privacidad">Privacidad</a> &nbsp;·&nbsp; <a href="https://github.com/fexpositog-lab/repro-audiolibros-releases/releases">Versiones</a>
+<a href="#capturas">Capturas</a> &nbsp;·&nbsp; <a href="#caracteristicas">Características</a> &nbsp;·&nbsp; <a href="#instalacion">Instalación APK</a> &nbsp;·&nbsp; <a href="#privacidad">Privacidad</a> &nbsp;·&nbsp; <a href="https://github.com/fexpositog-lab/repro-audiolibros-releases/releases">Versiones</a>
 
 <br/>
 
@@ -41,6 +41,23 @@ Android 8+ &nbsp;·&nbsp; PDF y EPUB &nbsp;·&nbsp; 100% Local y Offline &nbsp;�
 <img src="https://img.shields.io/badge/Android-8%2B-3DDC84?style=flat&logo=android&logoColor=white&labelColor=1F2937" alt="Android 8+" />
 <img src="https://img.shields.io/badge/Formatos-PDF_%26_EPUB-38BDF8?style=flat&labelColor=1F2937" alt="Formatos PDF y EPUB" />
 <img src="https://img.shields.io/badge/Privacidad-IndexedDB_Local-64748B?style=flat&labelColor=1F2937" alt="Privacidad IndexedDB Local" />
+
+</div>
+
+---
+
+<a id="capturas"></a>
+## Capturas de pantalla
+
+<div align="center">
+
+| Biblioteca e importación | Reproductor táctil |
+| :---: | :---: |
+| <img src="assets/screenshots/01-biblioteca.jpg" alt="Biblioteca e importación" width="240" /> | <img src="assets/screenshots/02-reproductor.jpg" alt="Reproductor táctil" width="240" /> |
+
+| Lectura continua | Ajustes y actualizaciones |
+| :---: | :---: |
+| <img src="assets/screenshots/03-lectura.jpg" alt="Lectura continua" width="240" /> | <img src="assets/screenshots/04-ajustes.jpg" alt="Ajustes y actualizaciones" width="240" /> |
 
 </div>
 
