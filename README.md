@@ -82,10 +82,12 @@ Android 8+ &nbsp;·&nbsp; PDF y EPUB &nbsp;·&nbsp; 100% Local y Offline &nbsp;�
 - **Limpieza opcional de ruido en PDF:** Filtra automáticamente encabezados repetidos, pies de página y números de página para una narración mucho más fluida.
 
 ### Reproductor táctil y voz nativa
-- **Voz nativa de Android:** Reproducción integrada mediante `@capacitor-community/text-to-speech` sin necesidad de configurar servidores externos ni depender de claves API.
+- **Voz nativa de Android:** Reproducción integrada directamente en el sistema sin necesidad de configurar servidores externos ni depender de claves API.
+- **Reproducción continua nativa en segundo plano:** Cola TTS nativa por capítulo dentro del servicio Android en primer plano (`mediaPlayback` + `WakeLock`), evitando pausas o cortes con la pantalla apagada y con reintento automático y salto al siguiente capítulo.
+- **Notificación multimedia persistente y controles Bluetooth:** Tarjeta multimedia en la barra de notificaciones y pantalla de bloqueo con portada, título, capítulo/párrafo y botones *Anterior*, *Reproducir/Pausar*, *Siguiente* y *Cerrar (`✕`)*, además de control completo desde auriculares Bluetooth (AVRCP).
 - **Barra de progreso táctil:** Desliza o toca para saltar grandes tramos del libro con vista previa en vivo de tiempo transcurrido, duración total, capítulo y párrafo destino.
 - **Velocidades ampliadas:** Selector rápido con velocidades de `0.75×` a `2×`, incluyendo **`1.3×`** y **`1.4×`**.
-- **Audio cuidado al detalle:** Pausas naturales («respiración»), diferenciación opcional de citas, diálogos y notas al pie, diccionario local de pronunciación, filtro DSP ligero, sonido ambiente local, *Sleep Timer* y controles multimedia en pantalla de bloqueo (*MediaSession*).
+- **Audio cuidado al detalle:** Pausas naturales («respiración»), diferenciación opcional de citas, diálogos y notas al pie, diccionario local de pronunciación, filtro DSP ligero, sonido ambiente local y *Sleep Timer*.
 
 ### Lectura corrida, Modo Coche y temas
 - **Lectura continua:** Vista tipo ebook sin tarjetas entre párrafos para deslizar cómodamente con el dedo, con botón estático *«← Ir a Biblioteca»*, marcadores y sincronización con el párrafo actual.
